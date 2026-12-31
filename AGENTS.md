@@ -2,10 +2,11 @@
 
 ## Business Requirements
 
-- An MVP of a Kanban style Project Management application as a web app  
+- An MVP of a Kanban style Project Management application as a web app
+- The title of the board is editable.   
 - The web app should only have 1 board
 - The board has fixed 5 columns that can be renamed  
-- Each card has a title and details only
+- Each card has a title, details and priority
 - Drag and drop interface to move cards between columns
 - Add a new card to a column; delete an existing card
 - No more functionality: no archive, no search/filter. Keep it simple.
@@ -16,18 +17,15 @@
 
 - Implemented as a modern NextJS app, client rendered
 - The NextJS app should be created in a subdirectory `frontend`
-- No persistence
+- Data persistence
 - No user management for the MVP
 - Use popular libraries
-- As simple as possible but with an elegant UI
+- Use an elegant UI
+- Provide a feature for user to select the priority and allow each card to be edited. 
 
-## Color Scheme
+## UI design
 
-- Accent Yellow: `#ecad0a` - accent lines, highlights
-- Blue Primary: `#209dd7` - links, key sections
-- Purple Secondary: `#753991` - submit buttons, important actions
-- Dark Navy: `#032147` - main headings
-- Gray Text: `#888888` - supporting text, labels
+- Use uberdesigner mcp to get one that best fit to the purpose of the site
 
 ## Strategy
 
@@ -40,4 +38,4 @@
 
 1. Use latest versions of libraries and idiomatic approaches as of today
 2. Keep it simple - NEVER over-engineer, ALWAYS simplify, NO unnecessary defensive programming. No extra features - focus on simplicity.
-3. Be concise. Keep README minimal. IMPORTANT: no emojis ever
+3. Be concise. Keep README minimal. IMPORTANT: use emojis

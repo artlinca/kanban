@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --color-page: #0c0c16;
+  --color-card: #16161f;
+}
+
+body {
+  background: var(--color-page);
+  color: #fff;
+  color-scheme: dark;
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid #9aa4ff;
+  outline-offset: 2px;
+}
+
+/* A light on the glass edge that follows the pointer */
+.rim {
+  padding: 1.5px;
+  background: radial-gradient(
+    280px circle at var(--x, 20%) var(--y, 0px),
+    rgb(255 255 255 / 0.9),
+    rgb(190 195 255 / 0.25) 40%,
+    rgb(255 255 255 / 0.08) 70%
+  );
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
