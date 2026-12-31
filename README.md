@@ -70,7 +70,7 @@ This is a skeleton project to be the basis for your Kanban project for Week 1 of
 
 You should clone this repo within your projects directory with:
 
-`git clone https://github.com/ed-donner/kanban.git`
+`git clone https://github.com/artlinca/kanban.git`
 
 And then refine the AGENTS.md before using in your Coding Agent of choice.
 
