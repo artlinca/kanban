@@ -1,0 +1,11 @@
+# Build from the project root: podman build -f deploy/Containerfile -t kanban frontend
+FROM docker.io/library/node:26-alpine AS build
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci
+COPY . .
+RUN STATIC_EXPORT=1 npm run build
+
+FROM docker.io/nginxinc/nginx-unprivileged:alpine
+COPY --from=build /app/out /usr/share/nginx/html
+EXPOSE 8080
